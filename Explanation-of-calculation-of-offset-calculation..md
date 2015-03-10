@@ -1,3 +1,4 @@
+```
 10:33 < mpickering> what's the difference between offsetValUnchanged and offsetValSame?
 10:34 < mpickering> it seems that the two names are synonyms but they have different values
 10:36 < alanz> The Same variant can introduce a new indentation, the Unchanged can't. So Same is only used when layout needs to be 
@@ -17,3 +18,4 @@
 10:39 < alanz> I think I finally have my head around this, and feel confident of it. I need to update the writeup to explain exactly 
                what is going on
 10:44 < alanz> Obv I ment after the =
+```
